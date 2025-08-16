@@ -1,0 +1,54 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    double num1,num2;
+    char operator;
+    char choice;
+    do{
+    printf("\n=====================\n");
+    printf("Simple calculator\n");
+    printf("======================\n");
+    // Get user input
+    printf("enter first number");
+    scanf("%If",&num1);
+
+    printf("enter second number");
+    scanf("%If",&num2);
+
+    printf("enter an operator(+,-,*,/):");
+    scanf("%c",&operator);
+
+    //perform calculator
+    switch(operator){
+case'+':
+    printf("Result:%2if+%2if = %2if\n",num1,num2,num1+num2);
+case'-':
+    printf("Result:%2if-2if = %2if\n",num1,num2,num1-num2);
+case'*':
+    printf("Result:%2if*%2if = %2if\n",num1,num2,num1*num2);
+    break;
+case'/':
+    if(num2=0){
+    printf("Result:%2if/%2if = %2if\n",num1,num2,num1/num2);
+    }else{
+    printf("error:division by zero is not allowed\n");
+    }
+    break;
+    defult:
+        printf("error: if invalid operator!\n:");
+
+    }
+
+     //ask if user wants to continue
+     printf("\n do you want to perform another calculator?(y/n):");
+     scanf("%c",&choice);
+    }while (choice=='y'||choice == "Y");
+
+    printf("thank you for using the calculator!\n");
+
+    return 0;
+}
+
+
